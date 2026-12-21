@@ -22,7 +22,7 @@ Meu nome é **Thiago Monteiro**, tenho 20 anos e sou desenvolvedor backend e est
 ### Projetos em destaque
 
 <details>
-  <summary><b>📦 Sabú - Sistema de Gestão Comercial</b></summary>
+  <summary><b>📦 Sabú - Sistema de Gestão Comercial (clique para ver)</b></summary>
 
   O Sabú foi desenvolvido para atender às demandas de uma empreendedora que está iniciando seu primeiro negócio de sabonetes artesanais. A plataforma conta com gerenciamento de vendas integrado diretamente ao controle de estoque, adaptado minuciosamente às particularidades da operação. O sistema está em conformidade com a Resolução da Diretoria Colegiada (RDC) nº 1.045/2026 da Anvisa.
 
@@ -67,7 +67,7 @@ Meu nome é **Thiago Monteiro**, tenho 20 anos e sou desenvolvedor backend e est
 </details>
 
 <details>
-  <summary><b>📊 Soldi - Gerenciador de Finanças Pessoais</b></summary>
+  <summary><b>📊 Soldi - Gerenciador de Finanças Pessoais (clique para ver)</b></summary>
 
   Aplicação desenvolvida em equipe (4 integrantes) para a disciplina de Técnicas de Programação II na Fatec Praia Grande. Soldi, que significa "dinheiro" em italiano, é um sistema completo de gestão financeira com dashboard interativo, análise por IA e controle total de receitas e despesas.
 
@@ -94,7 +94,7 @@ Meu nome é **Thiago Monteiro**, tenho 20 anos e sou desenvolvedor backend e est
 </details>
 
 <details>
-  <summary><b>🔗 EncurtaUrl - API REST para encurtamento de URLs</b></summary>
+  <summary><b>🔗 EncurtaUrl - API REST para encurtamento de URLs (clique para ver)</b></summary>
 
   API REST desenvolvida para consolidar meus estudos em Java e Spring Boot, aplicando boas práticas de arquitetura, segurança e design de APIs. URLs muito longas podem ser difíceis de compartilhar e pouco práticas em algumas situações. O EncurtaURL resolve esse problema ao armazenar o link original e gerar uma versão curta, facilitando o compartilhamento e o uso.
 
